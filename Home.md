@@ -1,1 +1,2 @@
-Welcome to the coupang-clone wiki!
+매일 공부했던 것을 간단하게 기록하는 위키입니다.
+요기 글들이 나중에 블로그에 포스팅 될수도..?
